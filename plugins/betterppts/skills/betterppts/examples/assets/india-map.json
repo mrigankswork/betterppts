@@ -1,0 +1,5 @@
+{ "groups": [
+    {"label": "Phase 1: launch metros", "color": "#8B1A3D", "states": ["Maharashtra", "Karnataka", "Delhi"]},
+    {"label": "Phase 2: expansion", "color": "#D99AAE", "states": ["Tamil Nadu", "Telangana", "Gujarat", "West Bengal"]}
+  ],
+  "default": "#D9D9D9", "borders": "#FFFFFF" }

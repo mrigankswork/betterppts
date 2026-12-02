@@ -1,0 +1,8 @@
+node_modules/
+.render/
+.cache/
+out/
+.DS_Store
+._*
+icon-*.png
+*.zip

@@ -1,0 +1,14 @@
+{
+  "name": "betterppts",
+  "owner": {
+    "name": "betterppts maintainers"
+  },
+  "plugins": [
+    {
+      "name": "betterppts",
+      "source": "./plugins/betterppts",
+      "description": "Dense case-competition PowerPoint decks with custom diagram plans, decision diagrams, colour icons and PowerPoint rendering."
+    }
+  ],
+  "description": "betterppts: a Claude Code skill for dense case-competition PowerPoint decks"
+}
