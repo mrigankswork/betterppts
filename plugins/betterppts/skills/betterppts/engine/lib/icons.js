@@ -1,10 +1,10 @@
 // Icons: Flaticon UIcons (official free Flaticon interface-icon set, shipped as web fonts)
-// rendered to transparent PNGs in any color, plus pass-through for downloaded Flaticon PNGs.
+// rendered to transparent PNGs in any color, plus pass-through for PNG files.
 //
 // Icon reference forms accepted everywhere in the kit:
 //   'chart-line-up'          -> UIcons regular-rounded (default style)
 //   'sr:chart-line-up'       -> solid-rounded   (rr|rs|sr|ss|br|bs|tr|ts)
-//   'path/to/icon.png'       -> a file (e.g. colorful icon downloaded from flaticon.com) used as-is
+//   'path/to/icon.png'       -> a file (e.g. the bundled colour set) used as-is
 // Attribution (Flaticon license): add "Icons: Flaticon (UIcons / Freepik)" in the appendix sources.
 const fs = require('fs');
 const path = require('path');

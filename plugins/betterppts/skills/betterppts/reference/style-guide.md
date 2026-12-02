@@ -61,7 +61,7 @@ These notes are distilled from a set of strong case-competition decks and two 18
 - The same chrome, with the runner on "Appendix".
 - Assumptions tables, calculations and survey details.
 - Hyperlinks to sources and to the Excel model ("Detailed calculations - Excel").
-- Credits: "Icons: Flaticon / UIcons", "Map: mapchart.net".
+- Credits: `deck.iconCredit()` for icons, "Map: mapchart.net".
 
 ## Content rules (from the guides)
 

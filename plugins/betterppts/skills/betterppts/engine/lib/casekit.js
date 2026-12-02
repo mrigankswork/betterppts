@@ -19,8 +19,6 @@ const { W, H } = T;
 // Default icon set: self-coloured navy-outline PNGs, drawn bare (no disc or box behind them).
 const COLOR_DIR = path.join(__dirname, '..', 'assets', 'icons-color');
 const COLOR_SET = JSON.parse(fs.readFileSync(path.join(COLOR_DIR, 'map.json'), 'utf8'));
-// PNGs are fetched per user by tools/setup-icons.js, so they are not redistributed with the skill
-const ICON_CACHE = process.env.CASECOMP_ICONS || path.join(require('os').homedir(), '.cache', 'betterppts', 'icons');
 
 // ---------------------------------------------------------------- geometry helpers
 function R(x, y, w, h) { return { x, y, w, h }; }
@@ -138,7 +136,7 @@ class Slide {
     if (this.deck.iconSet === 'color' && !icons.isFile(ref) && !(o.color === 'FFFFFF' && !o.circle)) {
       const file = this.deck.colorIcon(ref);
       if (file) { ref = file; o = { ...o, circle: false, ring: false }; }
-      else this.warn(`no colour icon (run engine/tools/setup-icons.js once) for "${ref}" - use a name from engine/assets/icons-color/map.json, or add one (reference/assets.md)`);
+      else this.warn(`no colour icon for "${ref}" - use a name from engine/assets/icons-color/map.json, or add one (reference/assets.md)`);
     }
     const d = Math.min(r.w, r.h), x = r.x + (r.w - d) / 2, y = r.y + (r.h - d) / 2;
     let color = o.color || this.ctx.pal.primary, pad = 0;
@@ -211,7 +209,7 @@ class Deck {
     const name = String(ref).replace(/^[a-z]{2}:/, '');
     if (this.iconMap[name]) return this.iconMap[name];
     const id = COLOR_SET.icons[name];
-    const file = id && path.join(ICON_CACHE, `icon-${id}.png`);
+    const file = id && path.join(COLOR_DIR, `${id}.png`);
     return file && fs.existsSync(file) ? file : null;
   }
   // attribution entry for the appendix: s.links(r, [..., deck.iconCredit()])

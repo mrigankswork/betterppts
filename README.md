@@ -19,13 +19,13 @@ In Claude Code:
 
 Then ask: "make a case comp deck for this case" and attach the brief.
 
-On first use Claude asks before installing the Node packages and downloading the icons.
+On first use Claude asks before installing the Node packages. The colour icons are included.
 
 ## Rights
 Copyright 2026 mrigankswork. All rights reserved. See `LICENSE`.
 
 ## Credits and licences
-- Icons: Hilmy Abiyyu A. on Flaticon, downloaded by each user and not included here. Credit them in your deck.
+- Colour icons: an original set included with the skill (see `LICENSE`).
 - Line icons: Flaticon UIcons (npm package).
 - Map boundaries: see `engine/assets/maps/SOURCE.md`.
 - Font: Open Sans (SIL Open Font License).

@@ -87,7 +87,7 @@ await deck.save('/abs/out.pptx');                   // renders icons, writes the
 - A missing file draws a grey placeholder and a warning.
 
 `s.icon(ref, r, {color, circle: fillHex, ring: lineHex, pad})` draws an icon.
-- `ref` is a UIcon name (`'rocket'`, regular rounded), a styled name (`'sr:rocket'`; styles `rr rs sr ss br bs tr ts`), or a PNG path (e.g. a colourful Flaticon icon).
+- `ref` is a UIcon name (`'rocket'`, regular rounded), a styled name (`'sr:rocket'`; styles `rr rs sr ss br bs tr ts`), or a PNG path.
 
 `s.notes(text)` adds speaker notes. `s.measureW(str, size, bold)` and `s.measureH(content, w, size)` measure text.
 

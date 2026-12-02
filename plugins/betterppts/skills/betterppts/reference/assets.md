@@ -6,14 +6,13 @@ Put every asset for a case in `<case>/assets/` and reference it with absolute pa
 
 ### 0. Default: the bundled colour set (offline)
 
-`engine/assets/icons-color/map.json` lists multicolour, navy-outline icons by **Hilmy Abiyyu A.** (Flaticon); `engine/tools/setup-icons.js` downloads them into `~/.cache/betterppts/icons`. The map links names such as `users-alt`, `lock`, `gavel` or `wallet` to files, so the usual `s.icon('lock', r)` and `icon:` options pick them up. This is `createDeck({ iconSet: 'color' })`, the default.
+`engine/assets/icons-color/` holds an original set of multicolour, navy-outline icons. `map.json` maps names such as `users-alt`, `lock`, `gavel` or `indian-rupee-sign` to files, so the usual `s.icon('lock', r)` and `icon:` options pick them up. This is `createDeck({ iconSet: 'color' })`, the default.
 
 - Drawn bare: discs and rings are ignored. Section bars turn light so the outlines stay visible.
 - A name outside the set prints a warning and falls back to a line icon. Fix it.
-- Some concepts use stand-ins: briefcase with cap (`graduation-cap`), people hierarchy (`handshake`), wallet (`indian-rupee-sign`), calendar (`time-fast`).
-- **Adding an icon:** find one by the same artist with Lineal Color style (`https://www.flaticon.com/search?word=<term>&author_id=1211&type=standard&color=lineal-color`, then check the author name on each result). Ask the user before downloading. Then run `node "$SKILL/engine/tools/flaticon-fetch.js" <id> --name icon --out ~/.cache/betterppts/icons` and add `"<name>": <id>` to `map.json`.
-- For one deck only: `createDeck({ iconMap: { 'truck-side': A('icons/truck.png') } })`.
-- Attribution is required: add `deck.iconCredit()` to the appendix links.
+- **Adding an icon:** draw it in `engine/tools/make-icons.js` with the same outline, fills and one shade, add any aliases there, then run `node "$SKILL/engine/tools/make-icons.js"`. Render and look at it before using it.
+- For one deck only: `createDeck({ iconMap: { 'factory': A('icons/factory.png') } })`.
+- `deck.iconCredit()` gives the appendix line.
 
 ### 1. Line icons: Flaticon UIcons (`iconSet: 'line'`, recoloured automatically)
 
@@ -48,21 +47,6 @@ In code, call `s.icon('users-alt', r, {...})` or `s.icon('sr:bullseye', r)`. Com
 | Ops / time | `calendar`, `time-fast`, `settings`, `tools`, `refresh`, `checkbox`, `clipboard-list` |
 | Sustainability | `leaf`, `recycle`, `water`, `sun`, `wind`, `bolt` |
 | Gov / social | `bank`, `building`, `school`, `hospital`, `scale`, `document` |
-
-### 2. Colourful icons from flaticon.com (through Chrome)
-
-Use these when the user wants full-colour, illustrated icons, or for stakeholder maps and mockups.
-- Flaticon blocks scripted search with a 403, so **search in the user's Chrome**. Load the `claude-in-chrome` skill, then use its browser tools.
-- Open `https://www.flaticon.com/search?word=<term>` (add `&type=standard` for colour icons, or filter by style). Pick icons from **one style pack** so they match, and note each icon's page URL.
-- Download them from the public CDN, which needs no login:
-
-  ```bash
-  node "$SKILL/engine/tools/flaticon-fetch.js" https://www.flaticon.com/free-icon/user_3135715 2304226 --out <case>/assets/icons
-  ```
-
-  The tool takes icon page URLs or numeric IDs and saves 512px PNGs named `<slug>-<id>.png`. It prints a credit line for each icon.
-- Use them as `s.icon('/abs/path/user-3135715.png', r)`. File icons keep their own colours; `color` is ignored.
-- **Attribution is required** by Flaticon's free licence. Add "Icons: Flaticon (flaticon.com)" plus the authors if known to the appendix sources (`s.links`).
 
 ## India maps: mapchart.net (the user's standard)
 
