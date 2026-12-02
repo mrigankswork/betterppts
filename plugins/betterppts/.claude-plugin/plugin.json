@@ -1,5 +1,23 @@
 {
   "name": "betterppts",
-  "version": "1.1.0",
-  "description": "Dense case-competition PowerPoint decks with custom diagram plans, decision diagrams, colour icons and PowerPoint rendering."
+  "version": "1.2.0",
+  "description": "Dense case-competition PowerPoint decks with custom diagram plans, decision diagrams, colour icons and PowerPoint rendering.",
+  "displayName": "betterppts",
+  "author": {
+    "name": "mrigankswork",
+    "url": "https://github.com/mrigankswork"
+  },
+  "homepage": "https://github.com/mrigankswork/betterppts",
+  "repository": "https://github.com/mrigankswork/betterppts",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/mrigankswork/betterppts/blob/main/plugins/betterppts/README.md",
+  "supportUrl": "https://github.com/mrigankswork/betterppts/issues",
+  "privacyPolicyUrl": "https://github.com/mrigankswork/betterppts/blob/main/plugins/betterppts/PRIVACY.md",
+  "keywords": [
+    "powerpoint",
+    "pptx",
+    "case-competition",
+    "consulting",
+    "slides"
+  ]
 }
