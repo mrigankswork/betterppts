@@ -1,6 +1,6 @@
-# betterppts
+# betterppts 
 
-A Claude Code skill that builds case-competition decks (.pptx and PDF).
+A Claude Code skill that builds case-competition decks (.pptx and PDF). Make better ppts :)
 
 ## Requirements
 - Claude Code
