@@ -26,6 +26,7 @@ Windows support has not yet been tested on a Windows computer.
 | Action | When | Where it goes |
 |---|---|---|
 | `npm install` of the packages in `engine/package.json` | First use, after asking you | The npm registry |
+| Optional extra icons from Flaticon (`cdn-icons-png.flaticon.com`) | Only if you want them and approve the list | Your case folder |
 | Web research, logo or photo downloads, and the optional map from mapchart.net | While building your deck; downloads need your approval | Your case folder |
 | Automating Microsoft PowerPoint (AppleScript on macOS, PowerShell on Windows) | Rendering | Opens your generated deck and exports PDF and images |
 | Writing deck files, a `.cache` folder and a `.render` folder | Building and rendering | Your case folder and the skill folder |
@@ -42,4 +43,4 @@ It has no telemetry, no server of its own and needs no account or API key. See [
 Check every figure, source and legal statement before you submit a deck. Estimates and assumptions are yours to defend.
 
 ## Credits and rights
-Colour icons: an original set included with the skill. Line icons: Flaticon UIcons. Map boundaries: see `skills/betterppts/engine/assets/maps/SOURCE.md`. Font: Open Sans (SIL Open Font License). Copyright 2026 mrigankswork; see `LICENSE`.
+Colour icons: an original set included with the skill. Any optional Flaticon icons stay under Flaticon's licence and need credit. Line icons: Flaticon UIcons. Map boundaries: see `skills/betterppts/engine/assets/maps/SOURCE.md`. Font: Open Sans (SIL Open Font License). Copyright 2026 mrigankswork; see `LICENSE`.

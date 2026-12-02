@@ -25,7 +25,8 @@ On first use Claude asks before installing the Node packages. The colour icons a
 Copyright 2026 mrigankswork. All rights reserved. See `LICENSE`.
 
 ## Credits and licences
-- Colour icons: an original set included with the skill (see `LICENSE`).
+- Colour icons: an original set of 130 drawings included with the skill (see `LICENSE`).
+- Optional: if you want other icons, Claude can fetch Flaticon ones for your own deck after you approve the list. Flaticon's licence applies to them.
 - Line icons: Flaticon UIcons (npm package).
 - Map boundaries: see `engine/assets/maps/SOURCE.md`.
 - Font: Open Sans (SIL Open Font License).

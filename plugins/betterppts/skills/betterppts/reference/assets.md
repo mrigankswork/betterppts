@@ -6,7 +6,7 @@ Put every asset for a case in `<case>/assets/` and reference it with absolute pa
 
 ### 0. Default: the bundled colour set (offline)
 
-`engine/assets/icons-color/` holds an original set of multicolour, navy-outline icons. `map.json` maps names such as `users-alt`, `lock`, `gavel` or `indian-rupee-sign` to files, so the usual `s.icon('lock', r)` and `icon:` options pick them up. This is `createDeck({ iconSet: 'color' })`, the default.
+`engine/assets/icons-color/` holds an original set of multicolour, navy-outline icons (130 drawings, 170+ names: business, money, people, law, places, transport, nature, tech, health, office). `map.json` maps names such as `users-alt`, `lock`, `gavel` or `indian-rupee-sign` to files, so the usual `s.icon('lock', r)` and `icon:` options pick them up. This is `createDeck({ iconSet: 'color' })`, the default.
 
 - Drawn bare: discs and rings are ignored. Section bars turn light so the outlines stay visible.
 - A name outside the set prints a warning and falls back to a line icon. Fix it.
@@ -47,6 +47,19 @@ In code, call `s.icon('users-alt', r, {...})` or `s.icon('sr:bullseye', r)`. Com
 | Ops / time | `calendar`, `time-fast`, `settings`, `tools`, `refresh`, `checkbox`, `clipboard-list` |
 | Sustainability | `leaf`, `recycle`, `water`, `sun`, `wind`, `bolt` |
 | Gov / social | `bank`, `building`, `school`, `hospital`, `scale`, `document` |
+
+### 2. Extra or specific icons from Flaticon (only with the user's approval)
+
+The bundled set (130 drawings, 170+ names) comes first. Offer Flaticon only when the user wants **more icons, a specific icon or a specific style**, or a concept truly isn't covered and they'd rather not have it drawn.
+
+1. **Find candidates** on flaticon.com in the browser (`https://www.flaticon.com/search?word=<term>&type=standard&color=lineal-color`). Pick one artist or pack, ideally navy-outline lineal colour so they sit well beside the bundled set.
+2. **Check without downloading:** `node "$SKILL/engine/tools/flaticon-fetch.js" --check <id or icon URL> ...`
+3. **Ask the user** and wait for a clear yes. State each icon (name and id), the source (`cdn-icons-png.flaticon.com`), the total size, where it will be saved, and that Flaticon's licence applies (free use needs attribution). A yes covers only that list; ask again for more.
+4. **Download into the case folder:** `node "$SKILL/engine/tools/flaticon-fetch.js" <ids> --out <case>/assets/icons`. Never save them inside the skill or commit them to a public repository.
+5. **Use them:** `createDeck({ iconMap: { 'drone': A('icons/drone-123456.png') } })`, or pass the file path to `s.icon`.
+6. **Credit:** add each author and the icon page to the appendix links.
+
+If the user says no, draw the icon (section 0) or use the closest bundled one.
 
 ## India maps: mapchart.net (the user's standard)
 

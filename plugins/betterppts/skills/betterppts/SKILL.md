@@ -71,9 +71,9 @@ Before round 1, run `open "$SKILL/previews/all-templates.jpg"` so the template p
 **Round 2: design** (one call, 2–3 questions)
 5. **Which design plan?** One option per plan, best first and marked "(Recommended)". The `preview` carries the whole plan, because the user may see only the dialog. "Other" lets them mix plans or describe their own.
 6. **Extra or swapped diagrams** (`multiSelect`). Offer 3–4 further diagrams designed for this case, each named by what it shows ("How a complaint moves, with her drop-off points"), never by type alone ("flowchart"). Say which slide each would go on. Leave out anything the rules already require; that goes in anyway.
-7. *(only if it matters)* **Icon look.** The default is the multicolour navy-outline set drawn bare (`iconSet: 'color'`). Ask only if the user or the brand suggests otherwise; the alternative is line icons (`iconSet: 'line'`).
+7. *(only if it matters)* **Icon look.** The default is the multicolour navy-outline set drawn bare (`iconSet: 'color'`). Ask only if the user or the brand suggests otherwise; the alternatives are line icons (`iconSet: 'line'`) or extra Flaticon icons they approve.
 
-8. **Downloads.** Photos must be downloaded. Pick the candidates before round 2, then ask in round 2 with the file names, source and size, so the **first** draft already has them. Never download without a clear yes.
+8. **Downloads.** Photos must be downloaded. If the user wants more or specific icons than the bundled set, offer Flaticon icons and ask approval with the list, source and size (`reference/assets.md`, section 2). Pick the candidates before round 2, then ask in round 2 with the file names, source and size, so the **first** draft already has them. Never download without a clear yes.
 
 If team name, members, college or logos are missing, don't ask again. Use clear placeholders (`[Team name]`, grey logo boxes) and list them at the end.
 
@@ -95,7 +95,7 @@ The chosen design plan is the approval. Record it at the top of `outline.md`, in
 
 ### 3. Get the assets (`reference/assets.md`)
 
-- **Icons:** the colour set is bundled; use the names in `engine/assets/icons-color/map.json`. For a missing concept, draw a matching one (see `reference/assets.md`); don't mix in a different style.
+- **Icons:** the colour set is bundled; use the names in `engine/assets/icons-color/map.json`. For a missing concept, draw a matching one, or, if the user wants specific icons, fetch Flaticon ones **only after they approve** (see `reference/assets.md`). Keep the style consistent.
 - **India map:**
   1. Write `map.json`.
   2. Run `node "$SKILL/engine/tools/mapchart-config.js" map.json --js`.
