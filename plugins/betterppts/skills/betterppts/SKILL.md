@@ -16,7 +16,9 @@ Claude Code shows the base directory when the skill loads. Use that absolute pat
 ### First run
 1. If `$SKILL/engine/node_modules` is missing, ask the user, then run `npm install` in `$SKILL/engine`.
 2. Colour icons are not shipped with the skill. Ask the user, then run `node "$SKILL/engine/tools/setup-icons.js"` (about 1 MB from Flaticon, saved in `~/.cache/betterppts/icons`). Without them the engine falls back to line icons.
-3. Final rendering needs macOS with Microsoft PowerPoint. Elsewhere, build the `.pptx` and tell the user that the visual check and PDF export have to be done by hand.
+3. Final rendering needs desktop Microsoft PowerPoint on macOS or Windows. Elsewhere, build the `.pptx` and tell the user that the visual check and PDF export have to be done by hand.
+
+On **Windows**: write paths in `require(...)` with forward slashes, quote paths that contain spaces, and use `start "" <file>` where these steps say `open`. Rendering needs no `pdftoppm` there; macOS needs it (`brew install poppler`).
 
 | Need | Read |
 |---|---|
